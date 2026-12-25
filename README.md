@@ -8,7 +8,7 @@ Aethervale is a complete open-world browser game in one self-contained HTML file
 
 ## Run it
 
-Open `index.html` directly in any modern browser, including as a local `file://` page. No build step and no server are required.
+Open `game/index.html` directly in any modern browser, including as a local `file://` page. No build step and no server are required. The make.fun hand-in program is `main.ts` at the repository root; it copies `game/` and `screenshots/` to the output directory and writes `dossier.json` with the vendored kit library in `vendor/makefun-game.ts`.
 
 ## Controls
 
